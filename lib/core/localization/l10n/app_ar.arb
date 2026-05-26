@@ -1,0 +1,14 @@
+{
+  "@@locale": "ar",
+  "appName": "حجز الغاز",
+  "loginTitle": "مرحباً بك",
+  "loginSubtitle": "أدخل رقم هاتفك للمتابعة",
+  "phoneNumber": "رقم الهاتف",
+  "continueText": "متابعة",
+  "continueAsGuest": "المتابعة كضيف",
+  "otpTitle": "تحقق من الهاتف",
+  "otpSubtitle": "أدخل الرمز المكون من 4 أرقام المرسل إلى",
+  "resendCode": "إعادة إرسال الرمز",
+  "didntReceiveCode": "لم تتلق الرمز؟",
+  "verify": "تحقق"
+}

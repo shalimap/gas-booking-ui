@@ -1,0 +1,17 @@
+{
+  "@@locale": "en",
+  "appName": "Gas Booking",
+  "@appName": {
+    "description": "The name of the application"
+  },
+  "loginTitle": "Welcome Back",
+  "loginSubtitle": "Enter your phone number to continue",
+  "phoneNumber": "Phone Number",
+  "continueText": "Continue",
+  "continueAsGuest": "Continue as Guest",
+  "otpTitle": "Verify Phone",
+  "otpSubtitle": "Enter the 4-digit code sent to",
+  "resendCode": "Resend Code",
+  "didntReceiveCode": "Didn't receive code?",
+  "verify": "Verify"
+}
